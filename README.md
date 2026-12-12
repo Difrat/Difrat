@@ -1,43 +1,48 @@
-<h1>Hi i'm  Michael 👋</h1>
+# Hi, I'm Michael 👋
 
-## Profile
+## About Me
 
-Я начинающий Python разработчик.
-Меня интересует направления <b>Back-End</b> и <b>DataScience</b>.
-Я ищу оплачиваемую стажировку или предложение работы на позицию <b>Junior Python Developer</b> по одному из выше указаннныйх или смежных направлениях.
+Я Python-разработчик (уровень **Junior+ / Начинающий Middle**), специализируюсь на **Back-End**, **информационной безопасности (OWASP ASVS Level 2)**, **DevOps** и **Data Science / ML**.
 
-## Skills
+Создаю надёжные, защищённые и масштабируемые веб-сервисы с полным циклом разработки — от проектирования архитектуры и базы данных до автоматического деплоя на Linux VPS. Открыт к предложениям на позицию **Junior+ / Middle Python Developer**.
 
-Python, PostgreSQL, Docker, HTML5, CSS, PyTorch.
+---
 
-<a href = 'https://leetcode.com/bozhenkomv1/'>Мой профиль на LeetCode</a>
-## My projects
+## 🛠 Технологический стек
 
-Простая нейросеть на PyTorch. Определяет в градациях серого какого цвета пиксель -> https://github.com/Difrat/NNGreyscale.git<br>
-Данный проект был посвещенн асинхроному программированию и парсингу -> https://github.com/Difrat/Bot_news.git<br>
-Сортировщик файлов в папке, тут я изучал автотесты и библеотеки для тестирования -> https://github.com/Difrat/Sorter_file.git
+* **Backend:** Python 3.11, FastAPI, Pydantic v2, SQLAlchemy, Alembic, PyJWT, bcrypt, aiohttp, aiogram
+* **Базы данных:** PostgreSQL 16 (проектирование схем, миграции, индексирование, бэкапы `pg_dump`)
+* **Безопасность (AppSec):** OWASP ASVS Level 2, защита от IDOR и Timing Attack, CSP, HSTS, Rate Limiting
+* **DevOps и инфраструктура:** Docker, Docker Compose, Nginx, Let's Encrypt (Certbot), GitHub Actions CI/CD, Linux VPS (UFW, Fail2ban)
+* **Тестирование:** Pytest (интеграционные и модульные тесты, изолированная тестовая БД)
+* **Data Science & ML:** PyTorch, NumPy, pandas
+* **Frontend:** React, TypeScript, Vite, Tailwind CSS
 
-## Stack of used libraries
+---
 
-<em>aiohttp, aiogram, asincio, aioschedule,
-bs4, lxml, reqests, 
-json, csv,
-psycopg2, NumPy,
-os, sys, pytorch, pandas</em>
+## 🚀 Избранные проекты
 
+### 1. [DIFRAT TaskList](https://github.com/Difrat/tasklist) — Full-Stack менеджер задач с защитой OWASP Level 2
+* **Живой стенд:** [https://tasklist.tbhw.ru](https://tasklist.tbhw.ru)
+* **Стек:** FastAPI, PostgreSQL, SQLAlchemy, Alembic, React, TypeScript, Docker, Nginx, GitHub Actions
+* **Особенности:** Слоистая архитектура (`routes -> services -> repositories`), JWT-аутентификация с отзывом токенов по `jti`, защита от IDOR, 24 автотеста `pytest` и автоматический CI/CD-деплой.
 
+### 2. [NNGreyscale](https://github.com/Difrat/NNGreyscale) — Нейросеть для распознавания оттенков серого
+* **Стек:** Python, PyTorch, NumPy
+* **Особенности:** Модель глубокого обучения для определения яркости пикселей в градациях серого.
 
-<!--
-**Difrat/Difrat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 3. [Bot_news](https://github.com/Difrat/Bot_news) — Асинхронный новостной Telegram-бот и парсер
+* **Стек:** Python, aiogram, aiohttp, asyncio, BeautifulSoup4, lxml
+* **Особенности:** Асинхронный сбор новостей и автоматическая рассылка по расписанию.
 
-Here are some ideas to get you started:
+### 4. [Sorter_file](https://github.com/Difrat/Sorter_file) — Утилита автоматической сортировки файлов
+* **Стек:** Python, pytest
+* **Особенности:** Инструмент для организации файловой структуры с покрытием модульными тестами.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔗 Контакты и ссылки
+
+* **Портфолио-проект:** [tasklist.tbhw.ru](https://tasklist.tbhw.ru)
+* **LeetCode:** [leetcode.com/bozhenkomv1](https://leetcode.com/bozhenkomv1/)
+
